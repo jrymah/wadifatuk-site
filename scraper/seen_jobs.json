@@ -48,6 +48,7 @@
     "0b0e881759ed8bf9",
     "0b20ad36da7817a7",
     "0bee1d68a555b3f8",
+    "0bf7e85676bdeb27",
     "0c22af96697aa780",
     "0c5b465bb272e0cf",
     "0c61dc3daf01f36c",
@@ -70,6 +71,7 @@
     "0fa9cac588f28a26",
     "0fec217bc5319db7",
     "0fffeda7a2a4245f",
+    "100b640f3288b8a6",
     "104c43aaa2a3b207",
     "1057cfaa1f393446",
     "10a2ddec7860fffa",
@@ -643,6 +645,7 @@
     "94423fd4c6198099",
     "9490d17a4e872251",
     "956204fef4570bd4",
+    "95a065a565ee7086",
     "95a3dae820668724",
     "95f2b217020500d1",
     "9628bc70ba85db89",
@@ -1283,6 +1286,7 @@
     "ch_d152926a2e5f",
     "ch_d1568c30e69d",
     "ch_d16ffae6d984",
+    "ch_d19918feec23",
     "ch_d1a549a46a86",
     "ch_d48ecc2233f8",
     "ch_d491df70fefc",
@@ -1380,6 +1384,7 @@
     "d10dd79049a3c5ee",
     "d10f31675004656a",
     "d123d09d717c4dda",
+    "d143208ad25a54af",
     "d151ab77a1df022e",
     "d1640d63100adc45",
     "d1f2e264113e0d85",
@@ -1716,6 +1721,7 @@
     "https://digitalhealth.sfh.med.sa/MOITalents/pages/Default.aspx",
     "https://digitalhealth.sfh.med.sa/MOITalents/pages/JobDetails.aspx?AnnID=A000000419",
     "https://digitalhealth.sfh.med.sa/MOITalents/pages/Jobs.aspx",
+    "https://docs.google.com/forms/d/e/1FAIpQLSc1NmOZ1Iy8vj60NiQpX7UNZHNomipWEStOhUjMQkCQ36D6rw/viewform",
     "https://docs.google.com/forms/d/e/1FAIpQLScjl-L6-7pe1jbF_lMuFNXYCj23lhQUyY5gqhAUL2pYFyVR-Q/viewform",
     "https://docs.google.com/forms/d/e/1FAIpQLSdJWjhgWas4DnrUpv-F8FGaTVQjlXZMDjXMZnsIaWRalDgImw/viewform",
     "https://docs.google.com/forms/d/e/1FAIpQLSdMtRuIQDlg8kw1hSb3_DRtEoimgeabfv5_AXxlfAVlQtB4zw/alreadyresponded",
@@ -2725,6 +2731,7 @@
     "https://www.ewdifh.com/jobs/86364",
     "https://www.ewdifh.com/jobs/86365",
     "https://www.ewdifh.com/jobs/86366",
+    "https://www.ewdifh.com/jobs/86367",
     "https://www.health.sa/ar/careers",
     "https://www.hipit.edu.sa/ar/new-trainee-registration",
     "https://www.hrdf.org.sa/products-and-services/programs/individuals/training/cooperative-training/",
@@ -2900,5 +2907,5 @@
     "https://zadk.academiaerp.com/signup/",
     "https://zurl.co/Thivz"
   ],
-  "updated_at": "2026-12-02T14:58:41.326255"
+  "updated_at": "2026-12-03T06:13:54.608104"
 }
