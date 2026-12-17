@@ -490,6 +490,7 @@
     "66079a8d4b12977b",
     "668cfccfac86ca85",
     "66a048ff84de725d",
+    "66aa9fa8d9d3971e",
     "66c11fd4cdc62790",
     "66f1b523f05ae7c8",
     "66fbcdc1173d7fe7",
@@ -1321,7 +1322,6 @@
     "ch_bd1209a6cfe6",
     "ch_bdca3f7e6db5",
     "ch_beadc1f434da",
-    "ch_bf68ef4512aa",
     "ch_bfea76eca029",
     "ch_c0076a314680",
     "ch_c078bf1b3c35",
@@ -1444,6 +1444,7 @@
     "ch_f817555f6373",
     "ch_f8357ec1efbb",
     "ch_f8beb09db26b",
+    "ch_f8dc871d90ed",
     "ch_f9cccf535260",
     "ch_f9d81ca46882",
     "ch_fa6d9f20dbd9",
@@ -2125,6 +2126,7 @@
     "https://srp.edu.sa/registration",
     "https://student-kawader-dev.track-progress.com/sign-in",
     "https://surveys.mot.gov.sa/s/57BF26102AB544F9BE5181ED4CE4D776",
+    "https://swissacademy.edu.sa/ar/hospitality-culinary-admission/",
     "https://sys.arbhaj.com/a_JobApp/Auth/login_nfth/ikram",
     "https://sys.arbhaj.com/a_JobApp/Auth/login_nfth/rehlat",
     "https://ta.ewa.edu.sa/apex/r/ewa/homepage/programs",
@@ -2948,6 +2950,7 @@
     "https://www.ewdifh.com/jobs/86449",
     "https://www.ewdifh.com/jobs/86450",
     "https://www.ewdifh.com/jobs/86452",
+    "https://www.ewdifh.com/jobs/86453",
     "https://www.fa.gov.sa/Services/ProgramDetails/3863fdfd-db76-4dd2-b0fb-b4c700d38760?page=1",
     "https://www.health.sa/ar/careers",
     "https://www.hipit.edu.sa/ar",
@@ -3144,5 +3147,5 @@
     "https://zadk.academiaerp.com/signup/",
     "https://zurl.co/Thivz"
   ],
-  "updated_at": "2026-12-17T12:22:29.172825"
+  "updated_at": "2026-12-17T21:54:20.047105"
 }
