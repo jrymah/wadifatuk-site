@@ -908,6 +908,7 @@
     "cce460b32623d4ba",
     "cd4fe285d74b46be",
     "cd96936b71601078",
+    "cda25b2fee0b97bb",
     "cdb9110241d3ffed",
     "cdda220d8fb87d39",
     "cde9e7cde81014c2",
@@ -1320,6 +1321,7 @@
     "ch_bd1209a6cfe6",
     "ch_bdca3f7e6db5",
     "ch_beadc1f434da",
+    "ch_bf68ef4512aa",
     "ch_bfea76eca029",
     "ch_c0076a314680",
     "ch_c078bf1b3c35",
@@ -1863,6 +1865,7 @@
     "https://edug.ju.edu.sa/ju/ui/home.faces",
     "https://edugate.drsulaimanalhabib.edu.sa/shc/init",
     "https://edugate.mu.edu.sa/mu/ui/guest/high_application_online/index/typeHighApplicationOnlineIndex.faces",
+    "https://edugate.nu.edu.sa/nu//ui/login/accessDenied.faces;jsessionid=FtCDVLC7ZUjmARHyFSimnd5D3VBsKKTERPAit7VIFuPQ3jMZGrHU!-2113040900",
     "https://edugate.nu.edu.sa/nu/init",
     "https://edugate.rcjy.edu.sa/jyup/ui/guest/application_online/index/bridgeHomeIndex.faces",
     "https://edugate.rcjy.edu.sa/jyup/unifiedAdmission",
@@ -2944,6 +2947,7 @@
     "https://www.ewdifh.com/jobs/86448",
     "https://www.ewdifh.com/jobs/86449",
     "https://www.ewdifh.com/jobs/86450",
+    "https://www.ewdifh.com/jobs/86452",
     "https://www.fa.gov.sa/Services/ProgramDetails/3863fdfd-db76-4dd2-b0fb-b4c700d38760?page=1",
     "https://www.health.sa/ar/careers",
     "https://www.hipit.edu.sa/ar",
@@ -3140,5 +3144,5 @@
     "https://zadk.academiaerp.com/signup/",
     "https://zurl.co/Thivz"
   ],
-  "updated_at": "2026-12-16T16:41:54.449921"
+  "updated_at": "2026-12-17T12:22:29.172825"
 }
