@@ -8,6 +8,7 @@
     "010706c2126a1ede",
     "01107587f336f5f3",
     "016ab8cb6a8aefd8",
+    "02af12f6f6f85466",
     "02c63add3326a014",
     "030c6b8af9fe60fa",
     "03297de0aa01d6f7",
@@ -306,6 +307,7 @@
     "3c09cd7f3ca0782d",
     "3c2d93c2a69eea68",
     "3c62974804092285",
+    "3c8e4cc058f4f095",
     "3cfa5e53c0596c6b",
     "3d1995d94b2d9096",
     "3dc9108289802111",
@@ -1176,6 +1178,7 @@
     "ch_72874f51fb94",
     "ch_729bf616861f",
     "ch_72f051f06e08",
+    "ch_7333baa018b2",
     "ch_736625577c6a",
     "ch_7370e4c9fe64",
     "ch_740b3e1eb100",
@@ -1463,6 +1466,7 @@
     "ch_f8dc871d90ed",
     "ch_f9cccf535260",
     "ch_f9d81ca46882",
+    "ch_fa0c6990ce5e",
     "ch_fa6d9f20dbd9",
     "ch_fbaae6378559",
     "ch_fbc2a6879b9e",
@@ -2114,6 +2118,7 @@
     "https://rpi.sa/register/ELT/BATCH003-ELT",
     "https://s.tuwaiq.edu.sa/UJNnt",
     "https://sa.zain.com/ar/ibm",
+    "https://sadeed.etec.gov.sa",
     "https://sadeed.etec.gov.sa/",
     "https://safeer2.moe.gov.sa/Portal/",
     "https://saia.gov.sa/ar/pages/62",
@@ -2984,6 +2989,8 @@
     "https://www.ewdifh.com/jobs/86470",
     "https://www.ewdifh.com/jobs/86472",
     "https://www.ewdifh.com/jobs/86475",
+    "https://www.ewdifh.com/jobs/86477",
+    "https://www.ewdifh.com/jobs/86478",
     "https://www.fa.gov.sa/Services/ProgramDetails/3863fdfd-db76-4dd2-b0fb-b4c700d38760?page=1",
     "https://www.health.sa/ar/careers",
     "https://www.hipit.edu.sa/ar",
@@ -3117,6 +3124,7 @@
     "https://www.linkedin.com/jobs/search/?f_C=76676810&geoId=100459316",
     "https://www.linkedin.com/jobs/search/?f_C=77016&geoId=100459316",
     "https://www.linkedin.com/jobs/search/?f_C=857235&geoId=100459316",
+    "https://www.linkedin.com/jobs/search/?f_C=86173118&geoId=100459316",
     "https://www.linkedin.com/jobs/search/?f_C=86335303&geoId=100459316",
     "https://www.linkedin.com/jobs/search/?f_C=87119910&geoId=100459316",
     "https://www.linkedin.com/jobs/view/4399975502/",
@@ -3185,5 +3193,5 @@
     "https://zadk.academiaerp.com/signup/",
     "https://zurl.co/Thivz"
   ],
-  "updated_at": "2026-12-22T22:51:16.014290"
+  "updated_at": "2026-12-23T13:06:08.994366"
 }
