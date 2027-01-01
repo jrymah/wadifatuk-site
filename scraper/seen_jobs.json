@@ -344,6 +344,7 @@
     "406bc5b166388170",
     "4073db8935997d0a",
     "412d7e80fd047bfe",
+    "41382d9cb3f11b90",
     "413ca1b7374e540c",
     "415649dc4d828a9d",
     "415bdd9c89d837bb",
@@ -1118,6 +1119,7 @@
     "ch_40f622fa0e90",
     "ch_41474268f68d",
     "ch_43725005dc7f",
+    "ch_43789cc724d9",
     "ch_43a766c17ea4",
     "ch_43b8accfd191",
     "ch_45270a435423",
@@ -1366,7 +1368,6 @@
     "ch_b9a59fec28bd",
     "ch_b9c83dd90ad9",
     "ch_b9cf744e1472",
-    "ch_b9f6af397e1f",
     "ch_b9ffadc51972",
     "ch_ba9adb9a006b",
     "ch_ba9f90a6e1eb",
@@ -2182,6 +2183,7 @@
     "https://rpi.sa/register/ELT/BATCH003-ELT",
     "https://s.tuwaiq.edu.sa/UJNnt",
     "https://sa.zain.com/ar/ibm",
+    "https://saac.gov.sa/ar/cooperative-training",
     "https://sadeed.etec.gov.sa",
     "https://sadeed.etec.gov.sa/",
     "https://safeer2.moe.gov.sa/Portal/",
@@ -3080,6 +3082,7 @@
     "https://www.ewdifh.com/jobs/86511",
     "https://www.ewdifh.com/jobs/86512",
     "https://www.ewdifh.com/jobs/86513",
+    "https://www.ewdifh.com/jobs/86515",
     "https://www.fa.gov.sa/Services/ProgramDetails/3863fdfd-db76-4dd2-b0fb-b4c700d38760?page=1",
     "https://www.health.sa/ar/careers",
     "https://www.hipit.edu.sa/ar",
@@ -3293,5 +3296,5 @@
     "https://zadk.academiaerp.com/signup/",
     "https://zurl.co/Thivz"
   ],
-  "updated_at": "2027-01-01T14:29:55.106952"
+  "updated_at": "2027-01-01T23:24:50.340708"
 }
